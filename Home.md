@@ -2,6 +2,8 @@
 
 Here I will explain how the web works. 
 
+This project consist in a web for the recruitment team and the interviewers, that allows them to, save applicants data and questions (and their categories and subcategories) to ask to the applicants.
+
 This project works in **four** parts:
 
 * Frontend, that is a SPA that works with VUE3
@@ -9,7 +11,23 @@ This project works in **four** parts:
 * Backend, that controls the REST calls from the Frontend.
 * Database, that works with SQLite3. For this project I used a [synchroniced SQLite package](https://www.npmjs.com/package/sqlite-sync).
 
-In the moment, the only parts of the CRUD that work are (regardless of the fact that CORS gives a problem):
+The web must allow you to,
+* View a list
+*Create a new
+*Edit
+*Remove from the database
+
+for each of this categories:
+
+* Applicants
+* Questions
+* Categories
+* Subcategories
+
+
+
+
+At the moment, the only parts of the CRUD that work are (regardless of the fact that CORS gives a problem):
 
 * Categories
 > CREATE, READ, UPDATE
@@ -19,6 +37,8 @@ In the moment, the only parts of the CRUD that work are (regardless of the fact 
 > CREATE, READ
 * Applicants
 > CREATE, READ, UPDATE
+
+DELETE doesn't works on any of the objects.
 
 
 
