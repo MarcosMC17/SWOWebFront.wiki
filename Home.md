@@ -38,7 +38,7 @@ At the moment, the only parts of the CRUD that work are (regardless of the fact 
 * Applicants
 > CREATE, READ, UPDATE
 
-DELETE doesn't works on any of the objects.
+DELETE doesn't works on any of the objects yet.
 
 
 
