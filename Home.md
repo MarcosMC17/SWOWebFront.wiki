@@ -79,5 +79,6 @@ The database has 4 tables:
 > PRIMARY KEY("IdSubcat" AUTOINCREMENT)
 
 
+# Notes
 
-
+* The code is slightly commented for a better understanding
