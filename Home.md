@@ -44,6 +44,8 @@ At the moment, the only parts of the CRUD that work are (regardless of the fact 
 
 DELETE doesn't works on any of the objects yet.
 
+Sometimes, the database data isn't charged on the frontend list (when the server is started or when the table rows are updated), so you have to click on other page of the web and return to the page you want to see. Or just reload.
+
 # Database
 The database has 4 tables:
 
