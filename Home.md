@@ -8,7 +8,7 @@ This project works in **four** parts:
 
 * Frontend, that is a SPA that works with VUE3
 * REST, the calls from the Frontend works with axios and they are recived and managed in the Backend with express
-* Backend, that controls the REST calls from the Frontend.
+* Backend, that controls the REST calls from the Frontend._ In this repository you will only find the Frontend part, for the Backend, visit [this page]._(https://github.com/MarcosMC17/SWOWebBack)
 * Database, that works with SQLite3. For this project I used a [synchroniced SQLite package](https://www.npmjs.com/package/sqlite-sync).
 
 The web must allow you to,
