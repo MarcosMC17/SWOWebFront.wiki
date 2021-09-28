@@ -41,4 +41,37 @@ At the moment, the only parts of the CRUD that work are (regardless of the fact 
 DELETE doesn't works on any of the objects yet.
 
 
+The database has 4 tables:
+
+* Applicants: 
+> "AppID"	INTEGER,
+> "IntDate"	Date,
+> "AppName"	varchar(255),
+> "AppPosition"	varchar(255),
+> "IntName"	varchar(255),
+> "IntPosition"	varchar(255),
+> "CodingScore"	int,
+> "stack"	varchar(255),
+> PRIMARY KEY("AppID" AUTOINCREMENT)
+
+* Questions: 
+> "QId"	INTEGER,
+> "Question"	varchar(255),
+> "IdCat"	varchar(255),
+> "IdSubcat"	varchar(255),
+> "SampleAnswer"	varchar(255),
+> PRIMARY KEY("QId" AUTOINCREMENT)
+
+* Categories:
+> "IdCat"	INTEGER,
+> "CatName"	varchar(255),
+> PRIMARY KEY("IdCat" AUTOINCREMENT)
+
+* Subcategories:
+> "IdSubcat"	INTEGER,
+> "SubcatName"	varchar(255),
+> PRIMARY KEY("IdSubcat" AUTOINCREMENT)
+
+
+
 
