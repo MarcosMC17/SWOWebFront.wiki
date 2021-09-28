@@ -1,4 +1,4 @@
-# Welcome to the SWOWebFront wiki!
+# Welcome to the SWO Web wiki!
 
 Here I will explain how the web works. 
 
