@@ -44,14 +44,14 @@ DELETE doesn't works on any of the objects yet.
 The database has 4 tables:
 
 * Applicants: 
-> "AppID"	INTEGER,
-> "IntDate"	Date,
-> "AppName"	varchar(255),
-> "AppPosition"	varchar(255),
-> "IntName"	varchar(255),
-> "IntPosition"	varchar(255),
-> "CodingScore"	int,
-> "stack"	varchar(255),
+> "AppID"	INTEGER
+> "IntDate"	Date
+> "AppName"	varchar(255)
+> "AppPosition"	varchar(255)
+> "IntName"	varchar(255)
+> "IntPosition"	varchar(255)
+> "CodingScore"	int
+> "stack"	varchar(255)
 > PRIMARY KEY("AppID" AUTOINCREMENT)
 
 * Questions: 
