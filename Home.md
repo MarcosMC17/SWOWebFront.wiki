@@ -17,9 +17,9 @@ This project works in **four** parts:
 # Requirements
 The web must allow you to,
 * View a list
-*Create a new
-*Edit
-*Remove from the database
+* Create a new
+* Edit
+* Remove from the database
 
 for each of this categories:
 
