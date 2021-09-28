@@ -44,7 +44,7 @@ DELETE doesn't works on any of the objects yet.
 The database has 4 tables:
 
 * Applicants: 
-> "AppID"	INTEGER
+> "AppID"	INTEGER\
 > "IntDate"	Date
 > "AppName"	varchar(255)
 > "AppPosition"	varchar(255)
