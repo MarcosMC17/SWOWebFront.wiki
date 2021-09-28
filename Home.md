@@ -5,7 +5,7 @@ Here I will explain how the web works.
 This project consist in a web for the recruitment team and the interviewers, that allows them to, save applicants data and questions (and their categories and subcategories) to ask to the applicants.
 
 
-Parts# 
+# Parts 
 This project works in **four** parts:
 
 * Frontend, that is a SPA that works with VUE3
