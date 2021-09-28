@@ -2,7 +2,7 @@
 
 Here I will explain how the web works. 
 
-This project consist in a web for the recruitment team and the interviewers, that allows them to, save applicants data and questions (and their categories and subcategories) to ask to the applicants.
+This project consist in a web for the recruitment team and the interviewers from SoftwareONE, that allows them to, save applicants data and questions (and their categories and subcategories) to ask to the applicants.
 
 
 # Parts 
